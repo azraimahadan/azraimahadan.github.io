@@ -6,7 +6,7 @@
 -->
 <html>
   <head>
-    <title>Azrai Mahadan | AI & Cloud Solutions Engineer</title>
+    <title>Azrai Mahadan | AI &amp; Cloud Solutions Engineer</title>
     <meta charset="utf-8" />
     <meta
       name="viewport"
@@ -17,6 +17,212 @@
       ><link rel="stylesheet" href="assets/css/noscript.css"
     /></noscript>
     <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+
+    <!-- Custom Layout & Social Highlight Enhancements -->
+    <style>
+      /* Top Nav Icon Alignment & Glow */
+      #nav ul.icons {
+        display: flex;
+        align-items: center;
+        gap: 0.4rem;
+      }
+      #nav ul.icons li a {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 2.35rem;
+        height: 2.35rem;
+        border-radius: 50%;
+        transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+      }
+      #nav ul.icons li a:hover {
+        transform: translateY(-2px);
+        background-color: rgba(255, 255, 255, 0.12);
+      }
+      #nav ul.icons li a img.hf-nav-icon {
+        width: 20px;
+        height: 20px;
+        margin: 0 !important;
+        display: block;
+      }
+
+      /* Highlighted Profile Pills in Bio Section */
+      .am-profile-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.75rem;
+        margin: 1.75rem 0 0.5rem 0;
+        clear: both;
+      }
+      .am-profile-pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.55rem;
+        padding: 0.55rem 1.15rem;
+        border: 2px solid #212931;
+        border-radius: 4px;
+        font-family: "Source Sans Pro", Helvetica, sans-serif;
+        font-size: 0.8rem;
+        font-weight: 900;
+        letter-spacing: 0.075em;
+        text-transform: uppercase;
+        text-decoration: none;
+        border-bottom: 2px solid #212931 !important;
+        color: #212931 !important;
+        background-color: #ffffff;
+        transition: all 0.2s ease-in-out;
+      }
+      .am-profile-pill:hover {
+        background-color: #18bfef;
+        border-color: #18bfef !important;
+        color: #ffffff !important;
+        transform: translateY(-2px);
+        box-shadow: 0 4px 12px rgba(24, 191, 239, 0.25);
+      }
+      .am-profile-pill img {
+        width: 18px;
+        height: 18px;
+        display: block;
+      }
+
+      /* Clean Section Cards & Typography */
+      .am-section {
+        padding: 2.75rem 3.5rem !important;
+        border-top: 2px solid #eeeeee;
+      }
+      .am-section-title {
+        font-size: 1.35rem;
+        letter-spacing: 0.08em;
+        margin-bottom: 1.5rem;
+        padding-bottom: 0.5rem;
+        border-bottom: 2px solid #18bfef;
+        display: inline-block;
+      }
+      .am-exp-item {
+        margin-bottom: 2rem;
+        padding-left: 1.25rem;
+        border-left: 3px solid #e2e2e2;
+        transition: border-color 0.2s ease;
+      }
+      .am-exp-item:hover {
+        border-left-color: #18bfef;
+      }
+      .am-exp-item:last-child {
+        margin-bottom: 0;
+      }
+      .am-role-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+        margin-bottom: 0.25rem;
+      }
+      .am-role-title {
+        font-size: 1.05rem;
+        font-weight: 900;
+        color: #212931;
+        margin: 0;
+      }
+      .am-role-date {
+        font-family: "Source Sans Pro", Helvetica, sans-serif;
+        font-size: 0.8rem;
+        font-weight: 700;
+        letter-spacing: 0.05em;
+        text-transform: uppercase;
+        color: #717981;
+      }
+      .am-company {
+        font-style: italic;
+        color: #555f66;
+        margin-bottom: 0.75rem;
+        font-size: 0.95rem;
+      }
+      .am-clean-list {
+        margin: 0;
+        padding-left: 1.2rem;
+      }
+      .am-clean-list li {
+        margin-bottom: 0.45rem;
+        line-height: 1.65;
+      }
+
+      /* Certifications & Recognitions Grid */
+      .am-grid-2 {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1rem;
+        margin-top: 0.5rem;
+      }
+      .am-card {
+        background: #f8f9fa;
+        border: 1px solid #e6e8eb;
+        border-radius: 4px;
+        padding: 1rem 1.25rem;
+      }
+      .am-card-label {
+        font-family: "Source Sans Pro", Helvetica, sans-serif;
+        font-size: 0.72rem;
+        font-weight: 900;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: #18bfef;
+        display: block;
+        margin-bottom: 0.25rem;
+      }
+      .am-card-text {
+        margin: 0;
+        font-size: 0.9rem;
+        line-height: 1.5;
+        color: #212931;
+      }
+
+      /* Footer Social Links Highlight */
+      #footer ul.icons.alt {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 0.6rem;
+      }
+      #footer ul.icons.alt li {
+        padding: 0;
+      }
+      #footer ul.icons.alt li a {
+        display: inline-flex !important;
+        align-items: center;
+        justify-content: center;
+        width: 2.6rem;
+        height: 2.6rem;
+        border-radius: 50%;
+        border: 1px solid #d0d5dd;
+        background-color: #ffffff;
+        transition: all 0.2s ease;
+      }
+      #footer ul.icons.alt li a:hover {
+        border-color: #18bfef;
+        background-color: #18bfef;
+        color: #ffffff !important;
+        transform: translateY(-2px);
+      }
+      #footer ul.icons.alt li a img {
+        width: 18px;
+        height: 18px;
+        display: block;
+      }
+
+      @media screen and (max-width: 736px) {
+        .am-section {
+          padding: 2rem 1.5rem !important;
+        }
+        .am-grid-2 {
+          grid-template-columns: 1fr;
+        }
+        .am-profile-pill {
+          width: 100%;
+          justify-content: center;
+        }
+      }
+    </style>
   </head>
   <body class="is-preload">
     <!-- Wrapper -->
@@ -60,6 +266,7 @@
             <a
               href="https://www.linkedin.com/in/mohamad-azrai-mahadan/"
               target="_blank"
+              title="LinkedIn"
               class="icon brands fa-linkedin"
               ><span class="label">LinkedIn</span></a
             >
@@ -68,6 +275,7 @@
             <a
               href="https://github.com/azraimahadan"
               target="_blank"
+              title="GitHub"
               class="icon brands fa-github"
               ><span class="label">GitHub</span></a
             >
@@ -76,6 +284,7 @@
             <a
               href="https://www.kaggle.com/azraimohamad"
               target="_blank"
+              title="Kaggle"
               class="icon brands fa-kaggle"
               ><span class="label">Kaggle</span></a
             >
@@ -84,20 +293,16 @@
             <a
               href="https://huggingface.co/azrai99"
               target="_blank"
-              class="icon brands"
+              title="Hugging Face"
               onmouseover="this.children[0].src='images/hgface icon blue.png'"
               onmouseout="this.children[0].src='images/hgface icon.png'"
             >
               <img
                 src="images/hgface icon.png"
-                style="
-                  width: 24px;
-                  height: 24px;
-                  margin-top: 20px;
-                  transition: color 0.3s;
-                "
+                alt="Hugging Face"
+                class="hf-nav-icon"
               />
-              <span class="label">Huggingface</span>
+              <span class="label">Hugging Face</span>
             </a>
           </li>
         </ul>
@@ -105,11 +310,11 @@
 
       <!-- Main -->
       <div id="main">
-        <!-- Featured Post -->
+        <!-- Featured Bio -->
         <article class="post featured">
           <header class="major">
             <h2>
-              <a href="#"
+              <a href="#experience" class="scrolly"
                 >Architecting Production AI <br />
                 &amp; Cloud Solutions</a
               >
@@ -120,42 +325,130 @@
             <span class="image left"
               ><img src="./images/dp az.png" alt="Mohamad Azrai bin Mahadan" />
             </span>
-            <br />Hi, I'm Azrai!<br />
-            I am an <strong>AI &amp; Cloud Solutions Engineer</strong> with over 3.5 years of experience bridging hands-on Agentic AI/ML engineering and enterprise cloud partner acceleration across JAPAC.<br />
-            Certified across <strong>Google Cloud, AWS, and Microsoft Azure</strong>, I specialize in designing production GenAI, RAG, and computer vision architectures—and translating complex cloud capabilities into measurable business outcomes. Fluent in <strong>English, Korean (TOPIK Level 6), and Malay</strong>, I thrive at the intersection of deep engineering and cross-border technical enablement.
+            Hi, I'm <strong>Azrai</strong>!<br />
+            I am an <strong>AI &amp; Cloud Solutions Engineer</strong> with 3.5+ years of experience bridging hands-on Agentic AI/ML engineering and enterprise cloud partner acceleration across JAPAC.<br /><br />
+            Certified across <strong>Google Cloud, AWS, and Microsoft Azure</strong>, I specialize in designing production GenAI, RAG, and computer vision architectures—and translating complex cloud capabilities into measurable commercial wins. Fluent in <strong>English, Korean (TOPIK Level 6), and Malay</strong>, I thrive at the intersection of deep technical architecture and cross-border enablement.
           </p>
+
+          <!-- Highlighted Profile Links -->
+          <div class="am-profile-links">
+            <a
+              href="https://www.linkedin.com/in/mohamad-azrai-mahadan/"
+              target="_blank"
+              class="am-profile-pill"
+            >
+              <i class="fab fa-linkedin"></i> LinkedIn
+            </a>
+            <a
+              href="https://github.com/azraimahadan"
+              target="_blank"
+              class="am-profile-pill"
+            >
+              <i class="fab fa-github"></i> GitHub
+            </a>
+            <a
+              href="https://www.kaggle.com/azraimohamad"
+              target="_blank"
+              class="am-profile-pill"
+            >
+              <i class="fab fa-kaggle"></i> Kaggle
+            </a>
+            <a
+              href="https://huggingface.co/azrai99"
+              target="_blank"
+              class="am-profile-pill"
+            >
+              <img src="images/hgface icon.png" alt="Hugging Face" /> Hugging Face
+            </a>
+          </div>
         </article>
 
-        <article>
-          <h3>EXPERIENCE</h3>
-          <p>
-            <strong>Inside Partner Solution Expert (Cloud Partner Engineer) — Concentrix (Dedicated to Google Cloud)</strong><br />
-            <em>Jan 2026 – Present | Kuala Lumpur, Malaysia</em><br />
-            Collaborating with Google Cloud Inside Partner Development Managers (iPDMs) and South Korean ecosystem partners to accelerate <strong>$9M+ USD</strong> in AI and cloud pipeline, directly securing <strong>9 technical wins worth $2.4M USD</strong>. I lead technical discovery, architecture evaluations, RFP/RFI responses, SOW scoping, and post-sales deployment readiness for <strong>Gemini Enterprise</strong> alongside monthly 1-to-many AI technical workshops.
-          </p>
-          <p>
-            <strong>AI/ML Engineer — Telekom Malaysia (Group Network Technology)</strong><br />
-            <em>Jul 2023 – Dec 2025 | Kuala Lumpur, Malaysia</em><br />
-            Led end-to-end architecture and deployment of <strong>NOICE</strong> (an enterprise Agentic AI platform delivering GenAI-as-a-Service via hybrid-cloud microservices) and <strong>ViSE AI</strong> (a containerized YOLO computer vision solution on Cloud Alpha Edge that cut installation verification AHT by <strong>28%</strong> and boosted First Fix Right rates from <strong>87% to 91%</strong>). Also architected production RAG pipelines, MLOps CI/CD workflows, and hybrid GPUaaS-to-Azure data platforms.
-          </p>
+        <!-- Experience Section -->
+        <section id="experience" class="am-section">
+          <h3 class="am-section-title">EXPERIENCE</h3>
 
-          <h3>CERTIFICATIONS &amp; RECOGNITIONS</h3>
-          <ul>
-            <li><strong>Google Cloud Certified:</strong> Professional Cloud Architect (2026) &amp; Associate Cloud Engineer (2026)</li>
-            <li><strong>AWS Certified:</strong> Machine Learning Engineer – Associate (2025)</li>
-            <li><strong>Microsoft Certified:</strong> Azure AI Engineer Associate, Azure Developer Associate &amp; Azure Administrator Associate (2025)</li>
-            <li><strong>Awards:</strong> ICQCC Taiwan (2025) – <em>"Best Example of a Successful AI Automation Deployment"</em> (Project ViSE AI) &amp; TM Division Best Executive Award (2024)</li>
-          </ul>
+          <div class="am-exp-item">
+            <div class="am-role-header">
+              <h4 class="am-role-title">Inside Partner Solution Expert (Cloud Partner Engineer)</h4>
+              <span class="am-role-date">Jan 2026 – Present</span>
+            </div>
+            <div class="am-company">Concentrix (Dedicated to Google Cloud) &bull; Kuala Lumpur, Malaysia</div>
+            <ul class="am-clean-list">
+              <li>Accelerated <strong>$9M+ USD</strong> in AI and cloud pipeline with Google Cloud iPDMs and South Korean ecosystem partners, securing <strong>9 direct technical wins worth $2.4M USD</strong>.</li>
+              <li>Led technical discovery, architecture evaluations, RFP/RFI responses, and SOW scoping to unblock and validate GCP partner workloads.</li>
+              <li>Spearheaded post-sales technical enablement and deployment readiness for <strong>Gemini Enterprise</strong> alongside monthly 1-to-many AI technical workshops.</li>
+            </ul>
+          </div>
 
-          <h3>EDUCATION</h3>
-          <p>
-            <strong>Korea University, Seoul</strong> — Bachelor of Engineering in Computer Science and Engineering (2021 – 2023)<br />
-            <strong>Dongyang Mirae University, Seoul</strong> — Associate’s Degree in Computer Information Engineering (2019 – 2021)<br />
-            During my studies in Seoul, I interned as an Investment Assistant at the Malaysian Investment Development Authority (MIDA) and received an Incentive Award for my final-year deep learning project on real-time face analysis for customer segmentation.
-          </p>
+          <div class="am-exp-item">
+            <div class="am-role-header">
+              <h4 class="am-role-title">AI/ML Engineer</h4>
+              <span class="am-role-date">Jul 2023 – Dec 2025</span>
+            </div>
+            <div class="am-company">Telekom Malaysia (Group Network Technology) &bull; Kuala Lumpur, Malaysia</div>
+            <ul class="am-clean-list">
+              <li>Led end-to-end development of <strong>NOICE</strong>, an enterprise Agentic AI platform delivering GenAI-as-a-Service and automated reporting via hybrid-cloud microservices.</li>
+              <li>Built <strong>ViSE AI</strong>, a containerized YOLO computer vision pipeline on Cloud Alpha Edge that cut verification AHT by <strong>28%</strong> and boosted First Fix Right rates from <strong>87% to 91%</strong>.</li>
+              <li>Architected production RAG pipelines, Azure DevOps MLOps CI/CD workflows, and hybrid GPUaaS-to-Azure data platforms.</li>
+            </ul>
+          </div>
+        </section>
 
-          <hr />
-        </article>
+        <!-- Certifications & Recognitions Section -->
+        <section class="am-section">
+          <h3 class="am-section-title">CERTIFICATIONS &amp; RECOGNITIONS</h3>
+          <div class="am-grid-2">
+            <div class="am-card">
+              <span class="am-card-label">Google Cloud Certified (2026)</span>
+              <p class="am-card-text">Professional Cloud Architect &bull; Associate Cloud Engineer</p>
+            </div>
+            <div class="am-card">
+              <span class="am-card-label">AWS Certified (2025)</span>
+              <p class="am-card-text">Machine Learning Engineer – Associate</p>
+            </div>
+            <div class="am-card">
+              <span class="am-card-label">Microsoft Certified (2025)</span>
+              <p class="am-card-text">Azure AI Engineer, Azure Developer &amp; Azure Administrator Associate</p>
+            </div>
+            <div class="am-card">
+              <span class="am-card-label">Awards &amp; Honors</span>
+              <p class="am-card-text">ICQCC Taiwan (2025) Best AI Automation Deployment &bull; TM Division Best Executive Award (2024)</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Education & Languages Section -->
+        <section class="am-section">
+          <h3 class="am-section-title">EDUCATION &amp; LANGUAGES</h3>
+
+          <div class="am-exp-item">
+            <div class="am-role-header">
+              <h4 class="am-role-title">Bachelor of Engineering in Computer Science &amp; Engineering</h4>
+              <span class="am-role-date">2021 – 2023</span>
+            </div>
+            <div class="am-company">Korea University &bull; Seoul, South Korea</div>
+            <p style="margin-bottom: 0;">
+              Interned as an Investment Assistant at the Malaysian Investment Development Authority (MIDA) in Seoul and received an Incentive Award for my final-year deep learning research on real-time face analysis for customer segmentation.
+            </p>
+          </div>
+
+          <div class="am-exp-item">
+            <div class="am-role-header">
+              <h4 class="am-role-title">Associate’s Degree in Computer Information Engineering</h4>
+              <span class="am-role-date">2019 – 2021</span>
+            </div>
+            <div class="am-company">Dongyang Mirae University &bull; Seoul, South Korea</div>
+          </div>
+
+          <div class="am-card" style="margin-top: 1.5rem;">
+            <span class="am-card-label">Languages</span>
+            <p class="am-card-text">
+              <strong>Malay:</strong> Native &nbsp;&bull;&nbsp;
+              <strong>English:</strong> Fluent (TOEIC 970/990) &nbsp;&bull;&nbsp;
+              <strong>Korean:</strong> Fluent (TOPIK Level 6)
+            </p>
+          </div>
+        </section>
       </div>
 
       <!-- Footer -->
@@ -180,7 +473,6 @@
               <li><button type="button" id="submitButton">Send Message</button></li>
             </ul>
           </form>
-          <!-- Success or error message -->
           <div id="responseMessage" style="margin-top: 10px; color: green;"></div>
         </section>
 
@@ -194,19 +486,20 @@
           </section>
           <section>
             <h3>Phone</h3>
-            <p><a href="tel:+60173796075">(+60) 17-379 6075</a></p>
+            <p><a href="#contactForm" class="scrolly">Available upon request</a></p>
           </section>
           <section>
             <h3>Email</h3>
             <p><a href="mailto:mohdazraimahadan@gmail.com">mohdazraimahadan@gmail.com</a></p>
           </section>
           <section>
-            <h3>Links</h3>
+            <h3>Profiles</h3>
             <ul class="icons alt">
               <li>
                 <a
                   href="https://www.linkedin.com/in/mohamad-azrai-mahadan/"
                   target="_blank"
+                  title="LinkedIn"
                   class="icon brands fa-linkedin"
                   ><span class="label">LinkedIn</span></a
                 >
@@ -215,6 +508,7 @@
                 <a
                   href="https://github.com/azraimahadan"
                   target="_blank"
+                  title="GitHub"
                   class="icon brands fa-github"
                   ><span class="label">GitHub</span></a
                 >
@@ -223,9 +517,22 @@
                 <a
                   href="https://www.kaggle.com/azraimohamad"
                   target="_blank"
+                  title="Kaggle"
                   class="icon brands fa-kaggle"
                   ><span class="label">Kaggle</span></a
                 >
+              </li>
+              <li>
+                <a
+                  href="https://huggingface.co/azrai99"
+                  target="_blank"
+                  title="Hugging Face"
+                  onmouseover="this.children[0].src='images/hgface icon blue.png'"
+                  onmouseout="this.children[0].src='images/hgface icon.png'"
+                >
+                  <img src="images/hgface icon.png" alt="Hugging Face" />
+                  <span class="label">Hugging Face</span>
+                </a>
               </li>
             </ul>
           </section>
